@@ -1,1 +1,0 @@
-How to add contributions to page
